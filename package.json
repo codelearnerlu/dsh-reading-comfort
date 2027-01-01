@@ -1,0 +1,65 @@
+{
+  "name": "dsh-reading-comfort",
+  "version": "2.6.1",
+  "description": "Eye-friendly reading controls for DeepSeek Harness: adjustable body and Plugin Market text sizes, per-session and per-page remembered sizes, reading palettes, Ctrl/Cmd + wheel zoom, and typography that follows into code blocks and previews. DeepSeek Harness 护眼阅读插件。",
+  "license": "MIT",
+  "author": "codelearnerlu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codelearnerlu/dsh-reading-comfort.git"
+  },
+  "homepage": "https://github.com/codelearnerlu/dsh-reading-comfort#readme",
+  "bugs": {
+    "url": "https://github.com/codelearnerlu/dsh-reading-comfort/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "reading",
+    "accessibility",
+    "font-size",
+    "eye-comfort",
+    "theme",
+    "ui"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/market-icon.png",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.5 <0.5.0-0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js && node --check client.js && node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}

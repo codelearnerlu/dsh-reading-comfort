@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="eyeComfortBg" x1="8" y1="6" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2f7056"/>
+      <stop offset="1" stop-color="#102f25"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#eyeComfortBg)"/>
+  <path d="M11.5 32.5c6.4-9.6 14.4-14.3 20.5-14.3s14.1 4.7 20.5 14.3c-6.4 9.6-14.4 14.3-20.5 14.3s-14.1-4.7-20.5-14.3Z" fill="none" stroke="#e4f7ea" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="32" cy="32.5" r="8" fill="#91e2b7"/>
+  <circle cx="32" cy="32.5" r="3.4" fill="#123b2c"/>
+  <path d="m50 12 1.4 4.2 4.2 1.4-4.2 1.4L50 23.2l-1.4-4.2-4.2-1.4 4.2-1.4L50 12Z" fill="#f4d58a"/>
+</svg>
